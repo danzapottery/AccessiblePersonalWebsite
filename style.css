@@ -43,7 +43,46 @@ main {
   width: 90%;
   margin: 2rem auto;
 }
+/* NEW: High-specificity navigation styling so white text on dark maroon stays visible */
+ul#main-nav {
+  display: flex;
+  justify-content: space-evenly;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 25px 0;
+  background-color: #4a1525;
+  border-radius: 10px;
+}
 
+ul#main-nav li {
+  margin: 0;
+  flex-grow: 1;
+  text-align: center;
+}
+
+ul#main-nav li a {
+  display: block;
+  padding: 14px 12px;
+  color: #ffffff;
+  background-color: transparent;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+ul#main-nav li a.active {
+  background-color: #e0533c;
+  color: #ffffff;
+}
+
+ul#main-nav li:first-child a {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+ul#main-nav li:last-child a {
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
 .skip-link {
   position: absolute;
   top: -100px;
