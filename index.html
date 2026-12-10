@@ -28,8 +28,8 @@
     </p>
 
     <div class="text-center mb-3">
-      <button type="button" class="btn btn-dark me-2" onclick="updateHomeTheme()">Accentuate Cards &amp; Sun</button>
-      <a href="#hobby-overview" class="btn btn-outline-dark" onclick="changeBannerText(event)">Refresh Welcome Text</a>
+      <button type="button" class="btn btn-dark me-2" onclick="updateHomeTheme()">Cards Dance!</button>
+      <a href="#hobby-overview" class="btn btn-outline-dark" onclick="changeBannerText(event)">Reset Text</a>
     </div>
 
     <p id="home-status" class="text-center fw-bold" role="status" aria-live="polite"></p>
@@ -82,14 +82,14 @@
     function changeBannerText(event) {
       event.preventDefault();
       $("#home-intro").text("Dancing, throwing clay, and spending time with dachshunds—updated with JavaScript.");
-      $("#home-status").text("Welcome text updated.");
+      $("#home-status").text("Thanks for visiting my studio.");
     }
 
     function updateHomeTheme() {
       $(".home-card").toggleClass("highlight-panel");
       paletteStep = (paletteStep + 1) % sunPalette.length;
       document.getElementById("horizon-sun").setAttribute("fill", sunPalette[paletteStep]);
-      $("#home-status").text("Card styling and SVG sun color updated.");
+      $("#home-status").text("Sunlight for the studio.");
     }
   </script>
 </body>
